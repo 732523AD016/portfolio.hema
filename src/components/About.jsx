@@ -1,17 +1,16 @@
 import React from 'react';
-import stackImage from '../assets/about/image.png';
 import reactImage from '../assets/about/react.png';
 import nodeImage from '../assets/about/node.png';
 import mongoImage from '../assets/about/mongodb.png';
+import profileImg from '../assets/about/hema.png';
 
 const About = () => {
   return (
-    <section className="bg-[#ff2a2a] pt-20 pb-40 px-6 md:px-12 w-full relative overflow-hidden font-sans">
+    <section id="about" className="bg-[#ff2a2a] pt-20 pb-40 px-6 md:px-12 w-full relative overflow-hidden font-sans">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row gap-16 items-start">
         
-        {/* Left Side: ID Badge and Skills */}
+        {/* Left Side: ID Badge */}
         <div className="flex flex-col items-center w-full md:w-[350px] shrink-0 mt-12 md:mt-0">
-          
           <div data-aos="drop-bounce" className="relative flex justify-center w-full">
             {/* Lanyard string */}
             <div className="absolute -top-32 left-1/2 w-3 h-40 bg-black transform -translate-x-1/2 shadow-inner z-0"></div>
@@ -27,14 +26,13 @@ const About = () => {
               {/* Image Container */}
               <div className="w-full aspect-[3/4] overflow-hidden rounded-xl bg-gray-800 border-2 border-transparent">
                 <img 
-                  src={stackImage} 
-                  alt="Profile" 
+                  src={profileImg} 
+                  alt="Hema" 
                   className="w-full h-full object-cover"
                 />
               </div>
             </div>
           </div>
-
         </div>
 
         {/* Right Side: Info Content */}
@@ -42,10 +40,10 @@ const About = () => {
           
           <h2 className="text-4xl md:text-5xl font-black text-black mb-4">Hello!</h2>
           <p className="text-lg font-bold mb-12 leading-relaxed max-w-3xl text-red-50">
-            Hi, my name is <span className="text-black text-xl font-black mx-1 tracking-wide uppercase">Leeshark</span>, a passionate full-stack developer based in [Location], dedicated to crafting clean, functional, and highly scalable web applications.
+            Hi, my name is <span className="text-black text-2xl font-black mx-1 tracking-wide uppercase">Hema</span>, a passionate full-stack developer based in Erode, dedicated to crafting clean, functional, and highly scalable web applications.
           </p>
 
-          {/* Horizontal Skills Row (Transparent & Large) */}
+          {/* Horizontal Skills Row */}
           <div className="flex items-center gap-10 mt-8">
             <img 
               data-aos="zoom-in" data-aos-delay="300"

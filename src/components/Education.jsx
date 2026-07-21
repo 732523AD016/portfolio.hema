@@ -1,10 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
 
-/**
- * Education Section — Single File Version (CSS embedded inside JSX)
- * Just import and use: <Education />
- * Edit `educationData` below with your real details.
- */
 
 const educationData = [
   {
